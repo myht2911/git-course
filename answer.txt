@@ -1,0 +1,5 @@
+a. Câu lệnh để cài đặt email và name là gì?
+- Trả lời:
+git config --global user.name "<Tên của bạn>"
+git config --global user.email "<Email của bạn>"
+
